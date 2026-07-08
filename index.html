@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nestigo — Find Your Nest, Live Your Story</title>
+  <meta name="description" content="Nestigo helps students and young professionals find safe, affordable, and verified PG accommodations near colleges and workplaces.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="logo.jpeg">
+
+  <!-- Stylesheets (loaded in cascade order) -->
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="animations.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+  <!-- ================= PAGE LOADER ================= -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader-mark"></div>
+  </div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.jpeg" alt="Nestigo logo" class="brand-logo">
+        <span class="brand-name">Nesti<span>go</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="listings.html" class="nav-link">PG Listings</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-outline btn-sm">Log In</a>
+        <a href="listings.html" class="btn btn-primary btn-sm">Find a PG</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">Verified PG accommodations</span>
+            <h1>Find your nest, <span class="accent">live your story.</span></h1>
+            <p class="lead">Nestigo helps students and young professionals discover safe, affordable, and fully verified PG stays near colleges and workplaces — no fake listings, no hidden costs.</p>
+            <div class="hero-ctas">
+              <a href="listings.html" class="btn btn-primary">Browse PG Listings</a>
+              <a href="#how-it-works" class="btn btn-outline">How It Works</a>
+            </div>
+            <div class="hero-trust">
+              <div class="hero-trust-avatars">
+                <img src="https://i.pravatar.cc/100?img=32" alt="">
+                <img src="https://i.pravatar.cc/100?img=47" alt="">
+                <img src="https://i.pravatar.cc/100?img=15" alt="">
+              </div>
+              <p class="hero-trust-text"><strong>4,800+</strong> residents settled through Nestigo</p>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-visual-main">
+              <img src="https://as1.ftcdn.net/v2/jpg/07/49/76/44/1000_F_749764438_Bm1t4s1A9SeQzXxN02X20ncaylwL5Eo8.jpg" alt="A bright, comfortable PG room booked through Nestigo">
+            </div>
+            <div class="hero-float-card card-a">
+              <div class="pin-badge"><span class="pin-dot"></span>Verified</div>
+            </div>
+            <div class="hero-float-card card-b">
+              <div>
+                <div class="stat-number">4.8<span style="font-size: 1rem;">/5</span></div>
+                <div class="stat-label">Average resident rating</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Search bar — UI only, no live data -->
+        <div class="hero-search-wrap">
+          <form class="search-card" onsubmit="return false;">
+            <div class="search-field">
+              <label for="searchCity">City / Locality</label>
+              <input type="text" id="searchCity" placeholder="e.g. Koramangala, Bengaluru">
+            </div>
+            <div class="search-field">
+              <label for="searchType">Occupancy</label>
+              <select id="searchType">
+                <option>Single Sharing</option>
+                <option>Double Sharing</option>
+                <option>Triple Sharing</option>
+              </select>
+            </div>
+            <div class="search-field">
+              <label for="searchBudget">Budget</label>
+              <select id="searchBudget">
+                <option>Under ₹8,000</option>
+                <option>₹8,000 – ₹12,000</option>
+                <option>₹12,000 – ₹18,000</option>
+                <option>₹18,000+</option>
+              </select>
+            </div>
+            <button type="submit" class="search-submit">
+              Search PGs
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURE CARDS ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Why Nestigo</span>
+          <h2>Everything you need, nothing you don't</h2>
+          <p>We built Nestigo around the three things newcomers worry about most: trust, cost, and safety.</p>
+        </div>
+
+        <div class="grid grid-3">
+          <div class="feature-card card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#1B5E20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><path d="M12 3l8 4v5c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V7l8-4z"/></svg>
+            </div>
+            <h3>Verified Listings</h3>
+            <p>Every PG is physically inspected and photo-verified before it goes live — what you see is what you get.</p>
+          </div>
+
+          <div class="feature-card card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#1B5E20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+            </div>
+            <h3>Transparent Pricing</h3>
+            <p>No surprise brokerage or hidden charges. Rent, deposit, and inclusions are listed upfront.</p>
+          </div>
+
+          <div class="feature-card card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#1B5E20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-10a7 7 0 0114 0c0 5.5-7 10-7 10z"/><circle cx="12" cy="11" r="2.5"/></svg>
+            </div>
+            <h3>Near Colleges & Offices</h3>
+            <p>Filter by proximity to your campus or workplace and cut your commute down to minutes.</p>
+          </div>
+
+          <div class="feature-card card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#1B5E20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l7 4v6c0 5-3 8-7 10-4-2-7-5-7-10V6l7-4z"/></svg>
+            </div>
+            <h3>Safety First</h3>
+            <p>CCTV, biometric entry, and female-friendly wardens are flagged clearly on every listing.</p>
+          </div>
+
+          <div class="feature-card card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#1B5E20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg>
+            </div>
+            <h3>Easy Booking</h3>
+            <p>Shortlist, schedule a visit, and lock your room in a few taps — no long paperwork trails.</p>
+          </div>
+
+          <div class="feature-card card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#1B5E20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+            </div>
+            <h3>24/7 Support</h3>
+            <p>Real humans on chat and call for move-in help, complaints, or emergencies — any hour.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section class="section section-alt" id="how-it-works">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">The process</span>
+          <h2>From search to move-in in four steps</h2>
+          <p>A genuinely simple path — because relocating shouldn't feel like a second job.</p>
+        </div>
+
+        <div class="grid grid-4">
+          <div class="step-card card reveal">
+            <span class="step-number">01</span>
+            <h3>Search</h3>
+            <p>Tell us your city, budget, and occupancy preference.</p>
+          </div>
+          <div class="step-card card reveal">
+            <span class="step-number">02</span>
+            <h3>Shortlist</h3>
+            <p>Compare verified listings with real photos and honest reviews.</p>
+          </div>
+          <div class="step-card card reveal">
+            <span class="step-number">03</span>
+            <h3>Visit or Video Tour</h3>
+            <p>Schedule an in-person visit or request a live video walkthrough.</p>
+          </div>
+          <div class="step-card card reveal">
+            <span class="step-number">04</span>
+            <h3>Book & Move In</h3>
+            <p>Confirm your room online and move in with zero paperwork hassle.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURED LISTINGS ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Featured stays</span>
+          <h2>Popular PGs this month</h2>
+          <p>A snapshot of what's trending on Nestigo right now.</p>
+        </div>
+
+        <div class="grid grid-3">
+          <!-- Listing 1 -->
+          <article class="listing-card card reveal">
+            <div class="listing-media">
+              <img src="https://picsum.photos/seed/nestigo-pg-1/500/400" alt="Shared PG room interior in Koramangala">
+              <div class="listing-badge"><span class="pin-badge"><span class="pin-dot"></span>Verified</span></div>
+              <div class="listing-rating">★ 4.7</div>
+            </div>
+            <div class="listing-body">
+              <div class="listing-title-row">
+                <h3>Sunrise Nest PG</h3>
+                <div class="listing-price">₹9,500<small>/mo</small></div>
+              </div>
+              <div class="listing-location">📍 Koramangala, Bengaluru</div>
+              <div class="listing-amenities">
+                <span class="amenity-chip">WiFi</span>
+                <span class="amenity-chip">AC</span>
+                <span class="amenity-chip">Meals</span>
+              </div>
+              <div class="listing-actions">
+                <a href="listings.html" class="btn btn-outline btn-sm">View Details</a>
+                <a href="listings.html" class="btn btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Listing 2 -->
+          <article class="listing-card card reveal">
+            <div class="listing-media">
+              <img src="https://picsum.photos/seed/nestigo-pg-2/500/400" alt="Cozy PG bedroom near HSR Layout">
+              <div class="listing-badge"><span class="pin-badge"><span class="pin-dot"></span>Verified</span></div>
+              <div class="listing-rating">★ 4.9</div>
+            </div>
+            <div class="listing-body">
+              <div class="listing-title-row">
+                <h3>Urban Roost Residency</h3>
+                <div class="listing-price">₹11,000<small>/mo</small></div>
+              </div>
+              <div class="listing-location">📍 HSR Layout, Bengaluru</div>
+              <div class="listing-amenities">
+                <span class="amenity-chip">WiFi</span>
+                <span class="amenity-chip">Laundry</span>
+                <span class="amenity-chip">Gym</span>
+              </div>
+              <div class="listing-actions">
+                <a href="listings.html" class="btn btn-outline btn-sm">View Details</a>
+                <a href="listings.html" class="btn btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Listing 3 -->
+          <article class="listing-card card reveal">
+            <div class="listing-media">
+              <img src="https://picsum.photos/seed/nestigo-pg-3/500/400" alt="PG common area near Whitefield">
+              <div class="listing-badge"><span class="pin-badge"><span class="pin-dot"></span>Verified</span></div>
+              <div class="listing-rating">★ 4.6</div>
+            </div>
+            <div class="listing-body">
+              <div class="listing-title-row">
+                <h3>Greenhive Co-Living</h3>
+                <div class="listing-price">₹8,200<small>/mo</small></div>
+              </div>
+              <div class="listing-location">📍 Whitefield, Bengaluru</div>
+              <div class="listing-amenities">
+                <span class="amenity-chip">WiFi</span>
+                <span class="amenity-chip">Meals</span>
+                <span class="amenity-chip">CCTV</span>
+              </div>
+              <div class="listing-actions">
+                <a href="listings.html" class="btn btn-outline btn-sm">View Details</a>
+                <a href="listings.html" class="btn btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="load-more-wrap reveal">
+          <a href="listings.html" class="btn btn-outline">See All PG Listings</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STATS BAND ================= -->
+    <section class="stats-band">
+      <div class="container">
+        <div class="grid grid-4">
+          <div class="stat reveal">
+            <div class="stat-number" data-count="4800" data-suffix="+">0</div>
+            <div class="stat-label">Residents settled</div>
+          </div>
+          <div class="stat reveal">
+            <div class="stat-number" data-count="620" data-suffix="+">0</div>
+            <div class="stat-label">Verified PGs</div>
+          </div>
+          <div class="stat reveal">
+            <div class="stat-number" data-count="18" data-suffix="">0</div>
+            <div class="stat-label">Cities covered</div>
+          </div>
+          <div class="stat reveal">
+            <div class="stat-number" data-count="98" data-suffix="%">0</div>
+            <div class="stat-label">Satisfaction rate</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Resident stories</span>
+          <h2>What our residents say</h2>
+        </div>
+
+        <div class="grid grid-3">
+          <div class="testimonial-card card reveal">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">"I moved to Bengaluru not knowing anyone. Nestigo's listings were exactly as photographed — huge relief for a first-timer."</p>
+            <div class="testimonial-person">
+              <img src="https://i.pravatar.cc/100?img=5" alt="" class="testimonial-avatar">
+              <div>
+                <div class="testimonial-name">Ananya Rao</div>
+                <div class="testimonial-role">MBA Student</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card card reveal">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">"Transparent pricing sold me. No surprise brokerage, and the safety details were exactly as promised on move-in day."</p>
+            <div class="testimonial-person">
+              <img src="https://i.pravatar.cc/100?img=13" alt="" class="testimonial-avatar">
+              <div>
+                <div class="testimonial-name">Vignesh Kumar</div>
+                <div class="testimonial-role">Software Engineer</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card card reveal">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">"Booking took ten minutes flat. The support team even helped me reschedule my visit when my train got delayed."</p>
+            <div class="testimonial-person">
+              <img src="https://i.pravatar.cc/100?img=9" alt="" class="testimonial-avatar">
+              <div>
+                <div class="testimonial-name">Priya Sharma</div>
+                <div class="testimonial-role">Marketing Intern</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Questions</span>
+          <h2>Frequently asked questions</h2>
+        </div>
+
+        <div class="faq-wrap reveal">
+          <div class="faq-item">
+            <button class="faq-question">
+              How does Nestigo verify a PG listing?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Our field team visits every property in person, checks safety features and photographs the actual rooms, so what's listed online matches what you'll find on move-in day.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Are there any hidden charges or brokerage fees?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>No. Rent, security deposit, and inclusions (meals, WiFi, laundry) are listed upfront on every listing page, with no last-minute add-ons.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Can I book a PG without visiting it first?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes — you can request a live video walkthrough with the PG owner or warden before confirming your booking, ideal if you're relocating from another city.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              What if I have an issue after moving in?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Our support team is available every day to help resolve issues with maintenance, safety, or your PG owner directly.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Which cities does Nestigo currently operate in?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>We currently list verified PGs across 18 cities, with Bengaluru, Pune, and Hyderabad being our most active markets.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA BANNER ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <h2>Your next home is one search away</h2>
+          <p>Join thousands of students and young professionals who found a safe, affordable PG through Nestigo.</p>
+          <div class="cta-banner-actions">
+            <a href="listings.html" class="btn btn-white">Browse Listings</a>
+            <a href="contact.html" class="btn btn-outline" style="border-color: rgba(255,255,255,0.5); color: #fff;">Talk to Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <img src="logo.jpeg" alt="Nestigo logo" class="brand-logo">
+            <span class="brand-name">Nesti<span>go</span></span>
+          </a>
+          <p>Helping students and young professionals find safe, affordable, and verified PG accommodations across India.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">IG</a>
+            <a href="#" class="social-link" aria-label="Facebook">FB</a>
+            <a href="#" class="social-link" aria-label="LinkedIn">IN</a>
+            <a href="#" class="social-link" aria-label="Twitter">X</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="listings.html">PG Listings</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Partner With Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Legal</h4>
+          <ul class="footer-links">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Refund Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Nestigo. All rights reserved.</p>
+        <p>Find Your Nest, Live Your Story.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= SCROLL TO TOP ================= -->
+  <button class="scroll-top-btn" aria-label="Scroll to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="main.js"></script>
+</body>
+</html>

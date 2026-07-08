@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — Nestigo</title>
+  <meta name="description" content="Learn about Nestigo's story, mission, vision and values — built to make PG hunting safe and stress-free for students and young professionals.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/jpeg" href="logo.jpeg">
+
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="animations.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+  <div class="loader" aria-hidden="true"><div class="loader-mark"></div></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.jpeg" alt="Nestigo logo" class="brand-logo">
+        <span class="brand-name">Nesti<span>go</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="listings.html" class="nav-link">PG Listings</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-outline btn-sm">Log In</a>
+        <a href="listings.html" class="btn btn-primary btn-sm">Find a PG</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <main>
+    <!-- ================= PAGE BANNER ================= -->
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">About Nestigo</span>
+        <h1>Built by people who've felt the stress of PG hunting</h1>
+        <p class="lead">Nestigo started as a college project rooted in a real, everyday problem — and grew into a platform built to fix it for good.</p>
+      </div>
+    </section>
+
+    <!-- ================= STORY ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="story-layout">
+          <div class="story-media reveal">
+            <img src="https://picsum.photos/seed/nestigo-story/700/900" alt="Students discussing accommodation options">
+          </div>
+          <div class="reveal">
+            <span class="eyebrow">Our story</span>
+            <h2>From a shared frustration to a shared solution</h2>
+            <p style="margin-top: var(--space-sm);">Every year, thousands of students and young professionals move to new cities for college and work. Most run into the same wall: unverified listings, fake photos, unclear pricing, and safety concerns that turn an exciting move into a stressful scramble.</p>
+            <p style="margin-top: var(--space-sm);">Nestigo was founded to close that gap — a platform where every PG listing is checked, every price is upfront, and every resident can move in with confidence instead of anxiety.</p>
+
+            <div class="timeline" style="margin-top: var(--space-lg);">
+              <div class="timeline-item">
+                <span class="timeline-year">Year One</span>
+                <h4>The idea takes shape</h4>
+                <p>Interviews with 10+ students and professionals confirmed the same pain points again and again.</p>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-year">Year Two</span>
+                <h4>First verified listings go live</h4>
+                <p>We began onboarding and personally inspecting PGs across Bengaluru.</p>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-year">Today</span>
+                <h4>Scaling city by city</h4>
+                <p>Nestigo now supports residents across 18 cities, with more on the way.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MISSION / VISION ================= -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="mv-grid">
+          <div class="mv-card card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#1B5E20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21l2-7.5L2 9h7z"/></svg>
+            </div>
+            <h3>Our Mission</h3>
+            <p>To make finding a safe, affordable, and verified place to live effortless for anyone relocating to a new city.</p>
+          </div>
+          <div class="mv-card card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#1B5E20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <h3>Our Vision</h3>
+            <p>A future where no student or professional ever has to choose between affordability and peace of mind.</p>
+          </div>
+          <div class="mv-card card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#1B5E20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>
+            </div>
+            <h3>Our Promise</h3>
+            <p>Every listing physically verified. Every price shown upfront. Every resident supported, always.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VALUES ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">What we stand for</span>
+          <h2>Our core values</h2>
+        </div>
+        <div class="grid grid-4">
+          <div class="value-card card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#1B5E20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v5c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V6l8-4z"/></svg>
+            </div>
+            <h4>Trust</h4>
+            <p style="font-size: var(--fs-sm); margin-top: 0.4rem;">Every listing is verified before it ever reaches you.</p>
+          </div>
+          <div class="value-card card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#1B5E20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-10a7 7 0 0114 0c0 5.5-7 10-7 10z"/></svg>
+            </div>
+            <h4>Safety</h4>
+            <p style="font-size: var(--fs-sm); margin-top: 0.4rem;">Security features are checked, not just claimed.</p>
+          </div>
+          <div class="value-card card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#1B5E20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>
+            </div>
+            <h4>Transparency</h4>
+            <p style="font-size: var(--fs-sm); margin-top: 0.4rem;">No hidden charges, ever — what you see is what you pay.</p>
+          </div>
+          <div class="value-card card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#1B5E20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <h4>Community</h4>
+            <p style="font-size: var(--fs-sm); margin-top: 0.4rem;">We build for the people relocating, not just the listings.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STATS ================= -->
+    <section class="stats-band">
+      <div class="container">
+        <div class="grid grid-4">
+          <div class="stat reveal">
+            <div class="stat-number" data-count="4800" data-suffix="+">0</div>
+            <div class="stat-label">Residents settled</div>
+          </div>
+          <div class="stat reveal">
+            <div class="stat-number" data-count="620" data-suffix="+">0</div>
+            <div class="stat-label">Verified PGs</div>
+          </div>
+          <div class="stat reveal">
+            <div class="stat-number" data-count="18" data-suffix="">0</div>
+            <div class="stat-label">Cities covered</div>
+          </div>
+          <div class="stat reveal">
+            <div class="stat-number" data-count="98" data-suffix="%">0</div>
+            <div class="stat-label">Satisfaction rate</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <h2>Want to see it for yourself?</h2>
+          <p>Explore verified PG listings near your college or workplace today.</p>
+          <div class="cta-banner-actions">
+            <a href="listings.html" class="btn btn-white">Browse Listings</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <img src="logo.jpeg" alt="Nestigo logo" class="brand-logo">
+            <span class="brand-name">Nesti<span>go</span></span>
+          </a>
+          <p>Helping students and young professionals find safe, affordable, and verified PG accommodations across India.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">IG</a>
+            <a href="#" class="social-link" aria-label="Facebook">FB</a>
+            <a href="#" class="social-link" aria-label="LinkedIn">IN</a>
+            <a href="#" class="social-link" aria-label="Twitter">X</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="listings.html">PG Listings</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Partner With Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Legal</h4>
+          <ul class="footer-links">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Refund Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Nestigo. All rights reserved.</p>
+        <p>Find Your Nest, Live Your Story.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top-btn" aria-label="Scroll to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="main.js"></script>
+</body>
+</html>

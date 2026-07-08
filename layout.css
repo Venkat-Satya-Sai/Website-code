@@ -1,0 +1,159 @@
+/* ==========================================================================
+   NESTIGO — LAYOUT
+   Hero sections, page banners, and structural layout for each page.
+   ========================================================================== */
+
+/* ---------- Generic inner page banner (About / Services / Listings / Contact) ---------- */
+.page-banner {
+  padding-top: calc(var(--navbar-h) + var(--space-2xl));
+  padding-bottom: var(--space-xl);
+  background: var(--gradient-hero), var(--cream-100);
+  text-align: center;
+}
+.page-banner .eyebrow { margin-inline: auto; }
+.page-banner h1 { max-width: 780px; margin-inline: auto; }
+.page-banner p.lead { max-width: 620px; margin: var(--space-sm) auto 0; font-size: var(--fs-md); }
+.breadcrumb {
+  display: flex; justify-content: center; gap: 0.4rem;
+  font-size: var(--fs-sm); color: var(--ink-500); margin-bottom: var(--space-sm);
+}
+.breadcrumb a { color: var(--forest-700); font-weight: 600; }
+
+/* ---------- Home hero ---------- */
+.hero {
+  position: relative;
+  padding-top: calc(var(--navbar-h) + var(--space-xl));
+  padding-bottom: var(--space-2xl);
+  background: var(--gradient-hero), var(--cream-50);
+  overflow: hidden;
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: var(--space-2xl);
+  align-items: center;
+}
+.hero-copy h1 { margin-bottom: var(--space-sm); }
+.hero-copy p.lead { font-size: var(--fs-md); max-width: 480px; margin-bottom: var(--space-lg); }
+.hero-ctas { display: flex; gap: var(--space-sm); flex-wrap: wrap; margin-bottom: var(--space-lg); }
+.hero-trust { display: flex; align-items: center; gap: var(--space-md); flex-wrap: wrap; }
+.hero-trust-avatars { display: flex; }
+.hero-trust-avatars img {
+  width: 38px; height: 38px; border-radius: 50%;
+  border: 2.5px solid var(--cream-50);
+  object-fit: cover;
+  margin-left: -12px;
+}
+.hero-trust-avatars img:first-child { margin-left: 0; }
+.hero-trust-text { font-size: var(--fs-sm); color: var(--ink-700); }
+.hero-trust-text strong { color: var(--forest-900); }
+
+/* Hero visual: layered "nest" collage echoing the logo's pin/house shape */
+.hero-visual { position: relative; height: 100%; min-height: 420px; }
+.hero-visual-main {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+.hero-visual-main img { width: 100%; height: 100%; object-fit: cover; }
+
+.hero-float-card {
+  position: absolute;
+  background: rgba(255,253,249,0.92);
+  backdrop-filter: blur(10px);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  padding: var(--space-sm) var(--space-md);
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  animation: floatY 5s ease-in-out infinite;
+}
+.hero-float-card.card-a { top: 8%; left: -6%; animation-delay: 0s; }
+.hero-float-card.card-b { bottom: 10%; right: -8%; animation-delay: 1.2s; }
+.hero-float-card .stat-number { font-size: var(--fs-lg); }
+.hero-float-card .stat-label { margin-top: 0; font-size: var(--fs-xs); }
+
+/* Search card sits astride hero + next section, Airbnb-style */
+.hero-search-wrap { margin-top: var(--space-xl); position: relative; z-index: 5; }
+
+/* ---------- Stats band ---------- */
+.stats-band {
+  background: var(--forest-900);
+  padding-block: var(--space-xl);
+}
+.stats-band .stat-number { -webkit-text-fill-color: initial; background: none; color: var(--white); }
+.stats-band .stat-label { color: rgba(255,255,255,0.65); }
+
+/* ---------- Section: feature cards / how it works / listings preview / testimonials grid ---------- */
+.faq-wrap { max-width: 760px; margin-inline: auto; }
+
+/* ---------- About page ---------- */
+.story-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2xl);
+  align-items: center;
+}
+.story-media { border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); }
+.story-media img { width: 100%; aspect-ratio: 4/5; object-fit: cover; }
+
+.mv-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-md); }
+
+/* ---------- Services page ---------- */
+.service-row {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: var(--space-2xl);
+  align-items: center;
+  padding-block: var(--space-xl);
+  border-bottom: 1px solid var(--cream-200);
+}
+.service-row:last-child { border-bottom: none; }
+.service-row.reverse .service-media { order: 2; }
+.service-media {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  aspect-ratio: 4/3;
+}
+.service-media img { width: 100%; height: 100%; object-fit: cover; }
+.service-list { margin-top: var(--space-sm); display: flex; flex-direction: column; gap: 0.7rem; }
+.service-list li { display: flex; align-items: flex-start; gap: 0.6rem; font-size: var(--fs-sm); color: var(--ink-700); }
+.service-list .check {
+  width: 22px; height: 22px; border-radius: 50%;
+  background: var(--leaf-100); color: var(--forest-700);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.75rem; flex-shrink: 0; margin-top: 0.1rem;
+}
+
+/* ---------- Listings page ---------- */
+.results-header {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: var(--space-md); flex-wrap: wrap; gap: var(--space-sm);
+}
+.results-count { font-size: var(--fs-sm); color: var(--ink-500); }
+.sort-select { display: flex; align-items: center; gap: 0.5rem; font-size: var(--fs-sm); }
+.sort-select select { border: 1.5px solid var(--cream-200); border-radius: var(--radius-sm); padding: 0.5rem 0.8rem; }
+.listings-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-lg); }
+.load-more-wrap { text-align: center; margin-top: var(--space-xl); }
+
+/* ---------- Contact page ---------- */
+.contact-layout { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2xl); align-items: start; }
+.contact-card { padding: var(--space-lg); }
+
+/* ---------- CTA banner (shared) ---------- */
+.cta-banner {
+  background: var(--gradient-nest);
+  border-radius: var(--radius-lg);
+  padding: var(--space-2xl) var(--space-xl);
+  text-align: center;
+  color: var(--white);
+  position: relative;
+  overflow: hidden;
+}
+.cta-banner h2 { color: var(--white); }
+.cta-banner p { color: rgba(255,255,255,0.85); max-width: 520px; margin: var(--space-sm) auto var(--space-lg); font-size: var(--fs-md); }
+.cta-banner-actions { display: flex; gap: var(--space-sm); justify-content: center; flex-wrap: wrap; }

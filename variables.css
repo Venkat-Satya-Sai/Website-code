@@ -1,0 +1,81 @@
+/* ==========================================================================
+   NESTIGO — DESIGN TOKENS
+   Single source of truth for color, type, spacing, radius & motion.
+   Derived from the Nestigo logo: a forest-green-to-warm-orange nest/pin
+   holding a little bedroom — safety (green) meeting warmth (orange).
+   ========================================================================== */
+
+:root {
+  /* ---------- Brand colors (sampled from logo) ---------- */
+  --forest-900: #123D15;   /* deepest green — headers on dark, footer bg */
+  --forest-700: #1B5E20;   /* primary brand green — CTAs, links, icons */
+  --forest-500: #2F7D32;   /* mid green — hover states */
+  --leaf-400:   #55A64C;   /* fresh accent green — badges, success */
+  --leaf-100:   #E4F2E1;   /* pale green tint — soft backgrounds */
+
+  --orange-600: #E9690A;   /* deep warm orange — secondary CTA, price tags */
+  --orange-500: #F57C00;   /* primary orange — accents, highlights */
+  --amber-300:  #FFB74D;   /* soft amber — ratings, warm glows */
+  --amber-100:  #FFF1DE;   /* pale orange tint — soft backgrounds */
+
+  /* ---------- Neutrals (warm-tinted, not stock gray) ---------- */
+  --cream-50:   #FFFDF9;   /* page background */
+  --cream-100:  #FAF6EF;   /* section alt background */
+  --cream-200:  #F2ECE0;   /* card borders / dividers */
+  --ink-900:    #1C2620;   /* primary text — green-black, not pure black */
+  --ink-700:    #3E4A42;   /* secondary text */
+  --ink-500:    #6B7A70;   /* muted text / placeholders */
+  --white:      #FFFFFF;
+
+  /* ---------- Gradients (the "nest" signature) ---------- */
+  --gradient-nest: linear-gradient(135deg, var(--forest-700) 0%, var(--orange-500) 100%);
+  --gradient-nest-soft: linear-gradient(135deg, rgba(27,94,32,0.08) 0%, rgba(245,124,0,0.08) 100%);
+  --gradient-hero: radial-gradient(circle at 20% 20%, rgba(85,166,76,0.14), transparent 45%),
+                    radial-gradient(circle at 85% 15%, rgba(245,124,0,0.12), transparent 40%);
+
+  /* ---------- Typography ---------- */
+  --font-display: 'Bricolage Grotesque', 'Segoe UI', sans-serif;
+  --font-body: 'Inter', 'Segoe UI', sans-serif;
+
+  --fs-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
+  --fs-sm: clamp(0.875rem, 0.84rem + 0.18vw, 0.9375rem);
+  --fs-base: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+  --fs-md: clamp(1.125rem, 1.06rem + 0.3vw, 1.25rem);
+  --fs-lg: clamp(1.375rem, 1.25rem + 0.6vw, 1.75rem);
+  --fs-xl: clamp(1.75rem, 1.5rem + 1.2vw, 2.5rem);
+  --fs-2xl: clamp(2.25rem, 1.8rem + 2vw, 3.5rem);
+  --fs-3xl: clamp(2.75rem, 2.1rem + 3vw, 4.5rem);
+
+  /* ---------- Spacing scale ---------- */
+  --space-2xs: 0.375rem;
+  --space-xs: 0.625rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+  --space-3xl: 8.5rem;
+
+  /* ---------- Radius & shadow ---------- */
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-pin: 50% 50% 50% 0;   /* teardrop / map-pin shape echoing the logo */
+
+  --shadow-sm: 0 2px 10px rgba(28, 38, 32, 0.06);
+  --shadow-md: 0 10px 30px rgba(28, 38, 32, 0.09);
+  --shadow-lg: 0 24px 60px rgba(28, 38, 32, 0.14);
+  --shadow-glow-green: 0 12px 30px rgba(27, 94, 32, 0.22);
+  --shadow-glow-orange: 0 12px 30px rgba(245, 124, 0, 0.25);
+
+  /* ---------- Motion ---------- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 0.2s;
+  --dur-med: 0.4s;
+  --dur-slow: 0.7s;
+
+  /* ---------- Layout ---------- */
+  --container-max: 1240px;
+  --navbar-h: 84px;
+}

@@ -1,0 +1,31 @@
+/* ==========================================================================
+   NESTIGO — ANIMATIONS
+   Keyframes and motion utility classes used across the site.
+   ========================================================================== */
+
+@keyframes floatY {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-14px); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.94); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.hero-copy { animation: fadeInUp 0.9s var(--ease-out) both; }
+.hero-visual { animation: scaleIn 1s var(--ease-out) 0.15s both; }
+.hero-search-wrap { animation: fadeInUp 0.9s var(--ease-out) 0.3s both; }
+
+/* Staggered reveal helper — JS adds .in-view; nth-child stagger via delay vars */
+.reveal-stagger > * { transition-delay: calc(var(--stagger-i, 0) * 90ms); }
